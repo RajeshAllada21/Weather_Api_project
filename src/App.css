@@ -1,0 +1,76 @@
+/* Centering App */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main Container */
+h1 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.weather-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  max-width: 350px;
+  width: 90%;
+  text-align: center;
+}
+
+/* Input box */
+input[type="search"] {
+  width: 90%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 10px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+input[type="search"]:focus {
+  box-shadow: 0 0 5px #fff;
+}
+
+/* Button Style */
+button {
+  width: 95%;
+  padding: 10px;
+  border: none;
+  background: #02203c;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #03549c;
+  transform: scale(1.02);
+}
+
+/* Weather Result Box */
+.weather-result {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 15px;
+  border-radius: 12px;
+  color: #fff;
+}
+
+.weather-result h2 {
+  margin: 5px 0;
+  font-size: 18px;
+}
